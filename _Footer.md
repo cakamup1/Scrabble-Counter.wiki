@@ -1,1 +1,1 @@
-Hi
+(https://github.com/cakamup1/Scrabble-Counter/wiki/Functional-Requirements-(eng))
